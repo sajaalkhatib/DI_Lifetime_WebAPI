@@ -1,0 +1,6 @@
+@DI_Lifetime_WebAPI_HostAddress = http://localhost:5120
+
+GET {{DI_Lifetime_WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
